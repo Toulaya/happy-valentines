@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для Самой Особенной 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💖</text></svg>">
+</head>
+<body>
+    <!-- Фоновые элементы -->
+    <div class="hearts-background"></div>
+    <div class="sparkles"></div>
+    
+    <!-- Главный контейнер -->
+    <div class="container">
+        <!-- Заголовок с анимацией -->
+        <header class="header">
+            <div class="title-wrapper">
+                <h1 class="title-main">Для Тебя, <span class="name-highlight" id="herName">[Сидни Суини]</span></h1>
+                <div class="title-sub">Каждое мгновение с тобой - это подарок ❤️</div>
+            </div>
+            <div class="heart-pulse">💖</div>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="content">
+            <!-- Фото-секция -->
+            <section class="photo-section">
+                <div class="photo-frame" id="photoFrame">
+                    <div class="photo-carousel">
+                        <img src="photos/photo1.jpg" alt="Наше фото 1" class="carousel-photo active">
+                        <img src="photos/photo2.jpg" alt="Наше фото 2" class="carousel-photo">
+                        <img src="photos/photo3.jpg" alt="Наше фото 3" class="carousel-photo">
+                    </div>
+                    <div class="photo-controls">
+                        <button class="photo-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                        <div class="photo-dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="photo-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="photo-caption">Мои самые любимые моменты с тобой 💫</div>
+            </section>
+
+            <!-- Сообщение -->
+            <section class="message-section">
+                <div class="message-card">
+                    <div class="message-header">
+                        <i class="fas fa-heart message-icon"></i>
+                        <h2>Моё Признание</h2>
+                        <i class="fas fa-feather-alt message-icon"></i>
+                    </div>
+                    
+                    <div class="message-body">
+                        <div class="message-text" id="messageText">
+                            <p class="message-paragraph">Дорогая <span class="highlight">[Сидни]</span>,</p>
+                            <p class="message-paragraph">С того момента, как ты появилась в моей жизни, всё изменилось. Ты принесла с собой свет, тепло и смысл в каждый мой день.</p>
+                            <p class="message-paragraph">Твоя улыбка - это самое прекрасное, что я видел. Твой смех - самая красивая музыка. Твоё присутствие делает мир лучше.</p>
+                            <div class="qualities">
+                                <div class quality-item>
+                                    <i class="fas fa-star quality-icon"></i>
+                                    <span>Твоя доброта</span>
+                                </div>
+                                <div class="quality-item">
+                                    <i class="fas fa-sun quality-icon"></i>
+                                    <span>Твоя улыбка</span>
+                                </div>
+                                <div class="quality-item">
+                                    <i class="fas fa-magic quality-icon"></i>
+                                    <span>Твоя харизма</span>
+                                </div>
+                            </div>
+                            <p class="message-paragraph">Я благодарен судьбе за каждый момент рядом с тобой. Ты - мое самое большое счастье, моя муза, мой лучший друг и самая прекрасная девушка на свете.</p>
+                            <p class="message-paragraph">С любовью, которая растет с каждым днем,</p>
+                            <p class="signature">Твой <span class="love-word">[фанат!]</span> ❤️</p>
+                        </div>
+                        
+                        <div class="message-actions">
+                            <button class="action-btn" id="secretBtn">
+                                <i class="fas fa-gift"></i>
+                                Секретное послание
+                            </button>
+                            <button class="action-btn" id="memoryBtn">
+                                <i class="fas fa-memory"></i>
+                                Наши воспоминания
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Галерея чувств -->
+            <section class="feelings-section">
+                <h3 class="section-title">Что я чувствую рядом с тобой:</h3>
+                <div class="feelings-grid">
+                    <div class="feeling-card happiness">
+                        <div class="feeling-icon">😊</div>
+                        <h4>Счастье</h4>
+                        <p>Ты делаешь меня по-настоящему счастливым</p>
+                    </div>
+                    <div class="feeling-card inspiration">
+                        <div class="feeling-icon">✨</div>
+                        <h4>Вдохновение</h4>
+                        <p>Рядом с тобой хочется творить и становиться лучше</p>
+                    </div>
+                    <div class="feeling-card peace">
+                        <div class="feeling-icon">🕊️</div>
+                        <h4>Умиротворение</h4>
+                        <p>С тобой на душе так спокойно и хорошо</p>
+                    </div>
+                    <div class="feeling-card love">
+                        <div class="feeling-icon">💝</div>
+                        <h4>Любовь</h4>
+                        <p>Каждый день люблю тебя всё сильнее</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Музыкальный плеер -->
+            <section class="music-section">
+                <div class="music-player">
+                    <div class="music-header">
+                        <i class="fas fa-music"></i>
+                        <h3>Наш саундтрек</h3>
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <div class="player-controls">
+                        <button class="player-btn" id="playBtn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="song-info">
+                            <div class="song-title">Love Song for You</div>
+                            <div class="song-artist">Твой любимый исполнитель</div>
+                        </div>
+                        <div class="volume-control">
+                            <i class="fas fa-volume-up"></i>
+                            <input type="range" id="volumeSlider" min="0" max="100" value="70">
+                        </div>
+                    </div>
+                    <audio id="loveSong" loop>
+                        <source src="music/love_song.mp3" type="audio/mpeg">
+                        Ваш браузер не поддерживает аудио элемент.
+                    </audio>
+                </div>
+            </section>
+
+            <!-- Интерактивные пожелания -->
+            <section class="wishes-section">
+                <h3 class="section-title">Мои пожелания для тебя:</h3>
+                <div class="wishes-container">
+                    <div class="wish active">
+                        <div class="wish-number">01</div>
+                        <div class="wish-text">Вечной улыбки на твоих губах</div>
+                    </div>
+                    <div class="wish">
+                        <div class="wish-number">02</div>
+                        <div class="wish-text">Исполнения всех твоих желаний</div>
+                    </div>
+                    <div class="wish">
+                        <div class="wish-number">03</div>
+                        <div class="wish-text">Бесконечного счастья каждый день</div>
+                    </div>
+                    <div class="wish">
+                        <div class="wish-number">04</div>
+                        <div class="wish-text">Здоровья и энергии для новых свершений</div>
+                    </div>
+                </div>
+                <button class="wish-btn" id="nextWishBtn">Следующее пожелание <i class="fas fa-arrow-right"></i></button>
+            </section>
+        </main>
+
+        <!-- Футер с датой -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-date" id="currentDate">Сегодня: 03.02.2026...</div>
+                <div class="footer-counter">
+                    <i class="fas fa-heartbeat"></i>
+                    <span id="heartbeatCounter">115</span> ударов сердца, когда я думаю о тебе
+                </div>
+                <div class="footer-message">
+                    Создано с бесконечной любовью 💖
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальные окна -->
+    <div class="modal" id="secretModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3><i class="fas fa-lock"></i> Секретное послание</h3>
+            <div class="modal-body">
+                <p>Ты знаешь, что для меня самое ценное в этой жизни?</p>
+                <p class="secret-text">Это момент, когда ты улыбаешься мне. В этот момент всё вокруг замирает, и существует только твоя улыбка.</p>
+                <div class="secret-code">💖 + 😊 = ∞</div>
+                <p>Ты + Я = Навсегда ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="memoryModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3><i class="fas fa-book-open"></i> Наши воспоминания</h3>
+            <div class="modal-body">
+                <div class="memory-list">
+                    <div class="memory-item">
+                        <div class="memory-date">Первая встреча</div>
+                        <div class="memory-desc">Тот день, когда всё началось...</div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-date">Наш первый смех вместе</div>
+                        <div class="memory-desc">Как мы смеялись над...</div>
+                    </div>
+                    <div class="memory-item">
+                        <div class="memory-date">Особенный вечер</div>
+                        <div class="memory-desc">Помнишь, как мы...</div>
+                    </div>
+                </div>
+                <button class="add-memory-btn">Добавить наше воспоминание</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
